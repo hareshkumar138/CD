@@ -1,0 +1,3 @@
+Contact: abc@gmail.com
+Mail: student123@yahoo.com
+Invalid: student@gmail
